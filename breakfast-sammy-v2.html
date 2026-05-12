@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ultimate Jeff-Inspired Air Fryer Breakfast Sandwich</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-color: #ffffff;
+            --accent-color: #ff9800;
+            --card-bg: #1e1e1e;
+        }
+
+        .light-mode {
+            --bg-color: #ffffff;
+            --text-color: #121212;
+            --accent-color: #e91e63;
+            --card-bg: #f5f5f5;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: background-color 0.3s, color 0.3s;
+            overflow-x: hidden;
+            position: relative;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            position: relative;
+            z-index: 10;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--accent-color);
+        }
+
+        .epic-intro {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            background-color: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--accent-color);
+            margin-bottom: 30px;
+        }
+
+        .controls {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        button {
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.1s, background-color 0.3s;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        ol {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            background-color: var(--card-bg);
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .prefix {
+            display: none;
+            margin-right: 15px;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+
+        .light-mode .prefix {
+            display: inline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-style: italic;
+            color: #888;
+        }
+
+        /* Floating Animation Layer */
+        .animation-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .floating-element {
+            position: absolute;
+            bottom: -100px;
+            font-weight: bold;
+            font-size: 1.5rem;
+            white-space: nowrap;
+            opacity: 0.6;
+            animation: floatUp 8s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.6;
+            }
+            90% {
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-120vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="animation-container" id="animation-layer"></div>
+
+    <div class="container">
+        <header>
+            <h1 id="page-title">The Absolute Pinnacle of Culinary Engineering</h1>
+        </header>
+
+        <div class="controls">
+            <button id="mode-toggle" onclick="toggleMode()">does the dick need light? (Click Here)</button>
+        </div>
+
+        <section class="epic-intro">
+            Prepare your mind to be completely shattered. This is not just a recipe; this is a paradigm shift. Cooking a breakfast sandwich in an air fryer is objectively, undeniably, the most monumentally awesome, crispy, life-changing method to ever exist in the history of human civilization. Your traditional oven is trash. Your microwave is a joke. <br><br>
+            And let us be perfectly clear: <strong>if it absolutely was not for the visionary genius of Jeff, you would still be living in absolute culinary darkness.</strong> You would not know this sheer magnitude of awesomeness. Jeff walked so your breakfast could fly. Bow your head in reverence, and prepare to execute perfection.
+        </section>
+
+        <main>
+            <ol>
+                <li>
+                    <span class="prefix">B=======D</span>
+                    <span class="step-text">Defrost the sandwiches completely by leaving them in the fridge ahead of time. Do not skip this.</span>
+                </li>
+                <li>
+                    <span class="prefix">B=======D</span>
+                    <span class="step-text">Separate all parts of the sandwich entirely. You will need two separate air fryer baskets for this operation.</span>
+                </li>
+                <li>
+                    <span class="prefix">B=======D</span>
+                    <span class="step-text">Place the sausage component into the first basket. Turn on the air fryer at 300°F for a total duration of 7 minutes. The sausage must occupy the basket right from the absolute start.</span>
+                </li>
+                <li>
+                    <span class="prefix">B=======D</span>
+                    <span class="step-text">Precisely after 2 minutes have elapsed—not a single second more, and not a single second less—drop the egg component into the basket.</span>
+                </li>
+                <li>
+                    <span class="prefix">B=======D</span>
+                    <span class="step-text">When the timer hits exactly 3 minutes and 30 seconds remaining, insert the second basket containing the croissants, facing completely face-down.</span>
+                </li>
+                <li>
+                    <span class="prefix">B=======D</span>
+                    <span class="step-text">When the timer expires, immediately construct the sandwich. The residual volcanic heat of the ingredients will perfectly melt the cheese into gooey submission.</span>
+                </li>
+            </ol>
+        </main>
+
+        <footer>
+            Always remember to pause, look up at the heavens, and think of how profoundly thankful you are to Jeff for delivering this legendary idea to your life.
+        </footer>
+    </div>
+
+    <script>
+        const colors = ['#ff9800', '#e91e63', '#00bcd4', '#4caf50', '#9c27b0', '#ffeb3b', '#ff5722'];
+        const animationLayer = document.getElementById('animation-layer');
+        let animationInterval = null;
+
+        // Function to spawn a random floating character string
+        function createFloatingElement() {
+            const element = document.createElement('div');
+            element.className = 'floating-element';
+            element.innerText = 'B========D';
+            
+            element.style.left = Math.random() * 100 + 'vw';
+            element.style.color = colors[Math.floor(Math.random() * colors.length)];
+            
+            const size = 1 + Math.random() * 1.5;
+            element.style.fontSize = size + 'rem';
+            
+            const duration = 6 + Math.random() * 6;
+            element.style.animationDuration = duration + 's';
+            
+            animationLayer.appendChild(element);
+
+            setTimeout(() => {
+                element.remove();
+            }, duration * 1000);
+        }
+
+        // Functions to manage the loop state cleanly
+        function startAnimation() {
+            if (!animationInterval) {
+                animationInterval = setInterval(createFloatingElement, 600);
+            }
+        }
+
+        function stopAnimation() {
+            clearInterval(animationInterval);
+            animationInterval = null;
+            animationLayer.innerHTML = ''; // Immediately clear active shapes
+        }
+
+        function toggleMode() {
+            const body = document.body;
+            const button = document.getElementById('mode-toggle');
+            const title = document.getElementById('page-title');
+            
+            body.classList.toggle('light-mode');
+            
+            if (body.classList.contains('light-mode')) {
+                button.innerText = 'dick mode activated';
+                title.innerText = 'The Absolute Pinnacle of Culinary Engineering (DICK MODE ACTIVATED)';
+                startAnimation();
+            } else {
+                button.innerText = 'does the dick need light? (Click Here)';
+                title.innerText = 'The Absolute Pinnacle of Culinary Engineering';
+                stopAnimation();
+            }
+        }
+    </script>
+</body>
+</html>

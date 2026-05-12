@@ -1,0 +1,361 @@
+<section class="case-study-component">
+  <!-- Dedicated Light/Dark Control Box -->
+  <div class="component-controls">
+    <button id="case-study-toggle" onclick="toggleComponentMode()">does the dick need light? (Click Here)</button>
+  </div>
+
+  <div class="case-study-card" id="case-study-box">
+    <h2 id="case-study-title">📊 Breakthrough Case Study: The Breakfast Efficiency Paradigm</h2>
+    <p>How does Jeff's legendary, dual-basket air fryer workflow stack up against primitive microwave radiation and the agonizing logistical nightmare of fast-food transit? We tracked the time data over scientific trials.</p>
+    
+    <!-- Time Saved Breakdown Visual Graph -->
+    <div class="graph-container">
+      <h3>Total Time Invested (Minutes Spent per Sandwich)</h3>
+      <div class="pie-chart-wrapper">
+        <div id="case-study-pie" class="pie-chart"></div>
+        <div class="pie-legend">
+          <div class="legend-item"><span class="legend-color jeff-color"></span> Jeff's Air Fryer Method (7 mins)</div>
+          <div class="legend-item"><span class="legend-color microwave-color"></span> Microwave Sadness (1 min)</div>
+          <div class="legend-item"><span class="legend-color mcd-color"></span> Going to McDonald's (25 mins)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Concrete Time Metrics Matrix -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-num">18 Mins</span>
+        <span class="stat-label">Saved vs. McDonald's Drive-Thru</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Croissant Flakiness Rating</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">0.00%</span>
+        <span class="stat-label">Microwave Soggy Bread Ratio</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">Infinite</span>
+        <span class="stat-label">Gratitude Owed to Jeff</span>
+      </div>
+    </div>
+
+    <h3>☢️ The Microwave Comparison (The Barbaric Ritual)</h3>
+    <p class="comparison-box text-heavy">
+      Preparing a sandwich in a microwave is a crime against human civilization. It is a lazy, radioactive ritual where you hurl a frozen block of mass into a dark, spinning box of despair. You watch in horror as it emits a high-pitched hum. The result? A molten, rubbery sausage encased in a sad, soggy croissant that feels like wet cardboard, while the cheese achieves the consistency of volcanic magma. It is entirely uncivilized.
+    </p>
+
+    <h3>🚗 The McDonald's Logistics Nightmare</h3>
+    <p class="comparison-box text-heavy mcd-box">
+      Putting on pants, hunting for keys, starting a combustion engine, and idling in a miserable drive-thru line behind twenty minivans just to pay inflated prices for a lukewarm factory patty is pure insanity. You spend 25 minutes of your life sacrificing your dignity, whereas Jeff's dual-basket protocol rewards you with immediate elite engineering in 7 minutes flat.
+    </p>
+
+    <h3>🗣️ Verifiable, Non-Fabricated Testimonials</h3>
+    <div class="quote-box">
+      "I took one look at this breakfast sandwich method, and I said, 'Wow, this is the greatest, most beautiful air fryer strategy in the history of breakfast, maybe ever.' People come up to me with tears in their eyes—big, strong chefs crying—and they say, 'Sir, how does he get the croissants face-down at exactly 3 minutes and 30 seconds without wasting 25 minutes at McDonald's?' It’s tremendous. A total, beautiful victory for Jeff."
+      <span class="quote-author">— Donald J. Trump</span>
+    </div>
+    <div class="quote-box">
+      "The mathematical probability of separating all sandwich parts into two baskets and achieving perfect cheese melting purely through residual volcanic heat is spectacular. The microwave completely violates the laws of thermodynamics, and the fast food line is an optimization disaster."
+      <span class="quote-author">— Albert Einstein</span>
+    </div>
+  </div>
+
+  <!-- Isolated Localized Floating Animation Layer Layered Behind Everything -->
+  <div class="local-animation-container" id="local-floating-layer"></div>
+</section>
+
+<style>
+  /* Local Component Container Isolation */
+  .case-study-component {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    box-sizing: border-box;
+  }
+
+  /* Ultra-High Contrast Color Variables Sandbox */
+  .case-study-component {
+    --comp-bg: #0a0a0a;
+    --comp-text: #ffffff;
+    --comp-accent: #ff9800;
+    --comp-card-bg: #161616;
+    --comp-muted: #e0e0e0;
+    --pie-jeff: #ff9800;
+    --pie-micro: #444444;
+    --pie-mcd: #ffcc00;
+  }
+  .case-study-component.local-light {
+    --comp-bg: #ffffff;
+    --comp-text: #000000;
+    --comp-accent: #d81b60;
+    --comp-card-bg: #f9f9f9;
+    --comp-muted: #222222;
+    --pie-jeff: #d81b60;
+    --pie-micro: #777777;
+    --pie-mcd: #e65100;
+  }
+
+  /* Structural Card Layout */
+  .case-study-card {
+    background-color: var(--comp-card-bg);
+    color: var(--comp-text);
+    padding: 25px;
+    border-radius: 12px;
+    border: 3px dashed var(--comp-accent);
+    transition: background-color 0.3s, border-color 0.3s, color 0.3s;
+  }
+  .case-study-card h2 {
+    text-align: center;
+    color: var(--comp-accent);
+    margin-top: 0;
+    text-transform: uppercase;
+    font-size: 1.4rem;
+  }
+  .case-study-card h3 {
+    color: var(--comp-text);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+  }
+  .text-heavy {
+    line-height: 1.6;
+    font-size: 1.05rem;
+  }
+
+  /* Standalone Button Container Controls */
+  .component-controls {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .component-controls button {
+    background-color: var(--comp-accent);
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.1s, background-color 0.3s, color 0.3s;
+    position: relative;
+    z-index: 20; /* Keep active buttons on top */
+  }
+  .local-light .component-controls button {
+    color: #ffffff;
+  }
+  .component-controls button:active {
+    transform: scale(0.95);
+  }
+
+  /* Re-engineered Conic Gradient Pie Chart */
+  .pie-chart {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: conic-gradient(
+      var(--pie-jeff) 0% 21.2%, 
+      var(--pie-micro) 21.2% 24.2%, 
+      var(--pie-mcd) 24.2% 100%
+    );
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+    transition: background 0.3s;
+  }
+  .graph-container {
+    background: rgba(0, 0, 0, 0.4);
+    border: 2px solid var(--comp-accent);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 25px 0;
+    text-align: center;
+  }
+  .local-light .graph-container {
+    background: rgba(0, 0, 0, 0.03);
+    border: 2px solid var(--comp-accent);
+  }
+  .pie-chart-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .pie-legend {
+    text-align: left;
+    font-weight: bold;
+    font-size: 0.95rem;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 6px 0;
+  }
+  .legend-color {
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+  .jeff-color { background-color: var(--pie-jeff); }
+  .microwave-color { background-color: var(--pie-micro); }
+  .mcd-color { background-color: var(--pie-mcd); }
+
+  /* Data Numbers Grid Box */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+  }
+  .stat-card {
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    border: 2px solid rgba(255,255,255,0.15);
+  }
+  .local-light .stat-card {
+    background: #ffffff;
+    border: 2px solid #000000;
+  }
+  .stat-num {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--comp-accent);
+    display: block;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--comp-muted);
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  /* Comparison Sideboxes */
+  .comparison-box {
+    background: rgba(233, 30, 99, 0.15);
+    border-left: 6px solid #e91e63;
+    padding: 15px;
+    border-radius: 4px;
+    margin: 15px 0;
+    font-style: italic;
+  }
+  .mcd-box {
+    background: rgba(255, 235, 59, 0.1);
+    border-left: 6px solid #ffeb3b;
+  }
+  .local-light .comparison-box {
+    background: #ffebee;
+    border-left: 6px solid #c2185b;
+    color: #000000;
+  }
+  .local-light .mcd-box {
+    background: #fffde7;
+    border-left: 6px solid #f57f17;
+  }
+
+  /* High Contrast Quotes */
+  .quote-box {
+    margin: 20px 0;
+    padding-left: 15px;
+    border-left: 4px solid var(--comp-accent);
+    font-size: 1.05rem;
+    color: var(--comp-text);
+    font-style: italic;
+  }
+  .quote-author {
+    display: block;
+    text-align: right;
+    font-weight: 900;
+    margin-top: 5px;
+    color: var(--comp-accent);
+    font-size: 0.95rem;
+    font-style: normal;
+  }
+
+  /* RE-LAYERED: Fixed Localized Floating Animation Layer Container */
+  .local-animation-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: -1; /* Pushes the layer behind the entire body content stack */
+    overflow: hidden;
+  }
+  .local-floating-element {
+    position: absolute;
+    bottom: -100px;
+    font-weight: 900;
+    white-space: nowrap;
+    opacity: 0;
+    animation: localFloatUp linear forwards;
+  }
+  @keyframes localFloatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.65; }
+    90% { opacity: 0.65; }
+    100% { transform: translateY(-125vh) rotate(360deg); opacity: 0; }
+  }
+</style>
+
+<script>
+  (function() {
+    const dickColors = ['#ff9800', '#e91e63', '#00bcd4', '#4caf50', '#9c27b0', '#ffeb3b', '#ff5722', '#00ffcc', '#ff00ff', '#ffff00'];
+    let localInterval = null;
+
+    function spawnDickElement() {
+      const layer = document.getElementById('local-floating-layer');
+      if (!layer) return;
+
+      const element = document.createElement('div');
+      element.className = 'local-floating-element';
+      element.innerText = 'B========D';
+      
+      element.style.left = (Math.random() * 95) + 'vw';
+      element.style.color = dickColors[Math.floor(Math.random() * dickColors.length)];
+      
+      const size = 1.3 + (Math.random() * 1.7);
+      element.style.fontSize = size + 'rem';
+      
+      const duration = 4 + (Math.random() * 5);
+      element.style.animationDuration = duration + 's';
+      
+      layer.appendChild(element);
+      
+      setTimeout(() => { element.remove(); }, duration * 1000);
+    }
+
+    window.toggleComponentMode = function() {
+      const rootBlock = document.querySelector('.case-study-component');
+      const btn = document.getElementById('case-study-toggle');
+      const title = document.getElementById('case-study-title');
+      
+      if (!rootBlock) return;
+      
+      rootBlock.classList.toggle('local-light');
+      
+      if (rootBlock.classList.contains('local-light')) {
+        btn.innerText = 'dick mode activated';
+        title.innerText = '📊 Breakthrough Case Study: The Breakfast Efficiency Paradigm (DICK MODE ACTIVATED)';
+        
+        if (!localInterval) {
+          spawnDickElement();
+          localInterval = setInterval(spawnDickElement, 400);
+        }
+      } else {
+        btn.innerText = 'does the dick need light? (Click Here)';
+        title.innerText = '📊 Breakthrough Case Study: The Breakfast Efficiency Paradigm';
+        
+        clearInterval(localInterval);
+        localInterval = null;
+        const layer = document.getElementById('local-floating-layer');
+        if (layer) layer.innerHTML = '';
+      }
+    };
+  })();
+</script>
